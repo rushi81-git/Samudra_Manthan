@@ -1,0 +1,32 @@
+# Virtual Environment
+myenv/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset
+dataset/
+
+# Ignore ALL runs
+runs/
+
+# Allow ONLY final best model
+!runs/detect/
+!runs/detect/water_waste_final/
+!runs/detect/water_waste_final/weights/
+!runs/detect/water_waste_final/weights/best.pt
+
+# Ignore pretrained models
+yolo*.pt
+
+# Ignore images and csv
+*.jpg
+*.jpeg
+*.png
+*.csv
+
+# Misc
+*.pkl

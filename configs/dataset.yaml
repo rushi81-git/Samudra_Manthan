@@ -1,0 +1,36 @@
+# ============================================================
+# Water Surface Waste Detection — Dataset Configuration
+# YOLOv11 Format (Ultralytics)
+# ============================================================
+
+path: C:/Users/Rushikesh/OneDrive/문서/Desktop/water_waste_detection/dataset
+
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: plastic
+  1: oil_spill
+
+names:
+  0: waste
+# Number of classes — UPDATE THIS to match your actual dataset
+nc: 6
+
+# Class names — UPDATE THESE to match your actual label names
+# These are common water waste categories; rename as needed
+names:
+  0: plastic_bottle
+  1: plastic_bag
+  2: foam
+  3: organic_waste
+  4: oil_spill
+  5: mixed_waste
+
+# ── OPTIONAL: Per-class weights for imbalanced datasets ──────
+# Increase weight for rare classes so model pays more attention to them
+# class_weights: [1.0, 1.2, 1.0, 0.8, 2.0, 1.0]
+
+# ── OPTIONAL: Anchors (leave blank to auto-compute) ──────────
+# anchors:
